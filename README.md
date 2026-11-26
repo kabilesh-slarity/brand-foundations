@@ -17,6 +17,12 @@ Every claim cites a book page (`[Wheeler p.112]`) or a web source with a URL and
 
 ## Install
 
+**Any agent (Claude Code, Cursor, Codex, Copilot and others), one command:**
+```bash
+npx skills add kabilesh-slarity/brand-foundations        # this project
+npx skills add kabilesh-slarity/brand-foundations -g     # every project (user-level)
+```
+
 **Claude Code, as a plugin (easiest to keep up to date):**
 ```
 /plugin marketplace add kabilesh-slarity/brand-foundations
