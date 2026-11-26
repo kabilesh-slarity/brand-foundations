@@ -1,0 +1,11 @@
+{
+  "name": "brand-foundations",
+  "owner": { "name": "kabilesh-slarity" },
+  "plugins": [
+    {
+      "name": "brand-foundations",
+      "source": "./",
+      "description": "Cited branding knowledge base: strategy, logo, packaging, UK/EU labelling, trademarks and launch."
+    }
+  ]
+}

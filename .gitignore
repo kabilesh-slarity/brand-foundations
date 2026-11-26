@@ -1,0 +1,6 @@
+.DS_Store
+# Book ledgers hold detailed notes on copyrighted books: keep them local.
+skills/brand-foundations/sources/books/
+skills/brand-foundations/sources/parts/
+# Per-brand context belongs in each project, not here.
+/brand-context.md
